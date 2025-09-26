@@ -1,0 +1,99 @@
+h1{
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: bold;
+    border-style: solid;
+    align-content: center;
+    color: rgb(10, 10, 10);
+    text-align: center;
+}
+
+h2{
+    font-weight: bold;
+    font-size: 40px;
+    font-family: sans-serif;
+}
+
+header, section, footer, aside, nav, article, hgroup{
+    display: block;
+}
+
+body{
+    text-align: center;
+    background: rgb(250, 252, 250);
+    width: 940px;
+    border: 1px solid black;
+    margin: 15px auto;
+}
+
+.header{
+    background: 1px solid rgb(36, 199, 90);
+    border: 1px solid rgb(36, 199, 90);
+    padding: 5px;
+    vertical-align: auto;
+}
+
+.header h1{
+    text-align: center;
+}
+
+.menu{
+    background: rgb(100, 148, 100);
+    padding: 5px 15px;
+    text-align: left;
+}
+
+.menu li{
+    list-style: none;
+    padding: 5px;
+    font: bold 12px verdana;
+    border: 1px solid black;
+    display: inline-block;
+}
+
+.seccion{
+    width: 600px;
+    margin: 20px;
+    float: left;
+   
+}
+
+article{
+    background: rgb(95, 182, 95);
+    border: 1px solid rgb(113, 209, 113);
+    margin-bottom: 15px;
+}
+
+time{
+    color: rgb(8, 8, 8);
+}
+
+article footer{
+    text-align: right;
+}
+
+.columna{
+    width: 300px;
+    float: left;
+    margin: 20px 0px;
+}
+
+.columna blockquote{
+    border: 0px solid black;
+    padding: 40px;
+    background: rgb(100, 148, 100);
+}
+
+.pie{
+    clear: both;
+    padding: 20px;
+    background: rgb(84, 165, 95);
+    color: rgb(7, 7, 7);
+}
+
+img{
+    width: 200px;
+    display: block;
+    margin: auto;
+    height: 140px;
+}
